@@ -11,7 +11,7 @@ rag-core.
 ## Installation
 
 ```bash
-uv pip install rag-generation
+uv pip install rag-aio
 ```
 
 The package depends only on `rag-core` and `httpx>=0.27` — no vendor SDKs are pulled in.
